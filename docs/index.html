@@ -3,26 +3,49 @@
     <head>
         <title>Tedi Documentation</title>
     </head>
-    <body> 
-        <h1 id="docs">Tedi - Text Editor</h1>
-        <p>
-            Tedi is a simple text editor. It uses no external dependencies and
-            written in pure C.
-        </p>
-
-        <br />
-        
-        <h2>Links</h2>
-        <ul>
-            <li>
-                <a href="#docs">Documentation</a>
-            </li>
-            <li>
-                <a href="https://github.com/kann4n/tedi">Source Code</a>
-            </li>
-            <li>
-                <a href="https://github.com/kann4n/tedi/releases">Download Binary</a>
-            </li>
-        </ul>
+    <body>
+        <header>
+            <h1 id="docs">Tedi - Text Editor</h1>
+            <p>
+                Tedi is a simple text editor for Unix-like systems. It uses no
+                external dependencies and written in pure C.
+            </p>
+            <br />
+            <h2>Links</h2>
+            <ul>
+                <li>
+                    <a href="#docs">Documentation</a>
+                </li>
+                <li>
+                    <a href="https://github.com/kann4n/tedi">Source Code</a>
+                </li>
+                <li>
+                    <a href="https://github.com/kann4n/tedi/releases">
+                        Download Binary
+                    </a>
+                </li>
+            </ul>
+        </header>
+        <main>
+            <h2>Installation</h2>
+            <p>
+                Download a binary from the
+                <a href="https://github.com/kann4n/tedi/releases">releases page</a>
+                or build from source (requires a C compiler and make):
+            </p>
+            <ul>
+                <li><code>git clone https://github.com/kann4n/tedi</code></li>
+                <li><code>cd tedi</code></li>
+                <li><code>make</code></li>
+                <li><code>./build/tedi</code></li>
+            </ul>
+            <p>
+                To run tedi from anywhere, copy the binary into a directory on
+                your <code>PATH</code>:
+            </p>
+            <ul>
+                <li><code>sudo cp build/tedi /usr/local/bin/</code></li>
+            </ul>
+        </main>
     </body>
 </html>
