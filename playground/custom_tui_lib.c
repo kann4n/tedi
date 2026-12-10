@@ -1,10 +1,3 @@
-/*
- * bugs: with some dimensions there is some misalignment and random chars
- *       popping up.
- *       the whole codebase needs to be refactored for ease of use,
- *       functionality, maintainability, and performance. without random bugs.
- */
-
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
