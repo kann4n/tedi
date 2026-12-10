@@ -20,7 +20,7 @@ TARGET_DEBUG   := $(BUILD_DIR)/tedi_debug
 OPT_FLAGS   := -O3 -march=native -s
 DEBUG_FLAGS := -g -O0
 
-.PHONY: all debug clean
+.PHONY: all debug run clean
 
 # Default target: release build
 all: CFLAGS += $(OPT_FLAGS)
@@ -29,6 +29,11 @@ all: $(TARGET_RELEASE)
 # Debug target
 debug: CFLAGS += $(DEBUG_FLAGS)
 debug: $(TARGET_DEBUG)
+
+# Clean, build release, and run
+run: clean
+	$(MAKE) all
+	./$(TARGET_RELEASE)
 
 # Link release executable
 $(TARGET_RELEASE): $(OBJ)
